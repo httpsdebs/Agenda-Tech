@@ -1,6 +1,0 @@
-[
-  {"nome": "Meetup de Python", "inicio": "2027-02-20", "fim": "2027-02-20",
-   "cidade": "São Paulo", "uf": "SP", "zona": "Oeste", "modalidade": "presencial", "tipo": "encontro",
-   "temas": ["Python", "Dados"], "gratuito": true, "url": "https://site-oficial-do-evento.exemplo/", "inscricao_ate": "2027-02-18",
-   "comunidade": "Nome da comunidade"}
-]

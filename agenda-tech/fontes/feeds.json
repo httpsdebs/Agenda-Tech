@@ -1,5 +1,0 @@
-[
-  {"_exemplo": "Copie este bloco para cada comunidade que publica um calendário .ics. Remova a chave _exemplo.",
-   "nome": "Nome da comunidade", "url": "https://exemplo.invalid/calendario.ics",
-   "cidade": "São Paulo", "uf": "SP", "modalidade": "presencial", "tipo": "encontro", "gratuito": true, "temas": ["Python"]}
-]
