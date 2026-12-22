@@ -1,7 +1,7 @@
-"""Importa para fontes/manual.json os eventos que o Gemini (ou qualquer pesquisa) devolveu em JSON.
+"""Importa uma lista de eventos em JSON para fontes/manual.json.
 
-Uso:  python -m src.importar resposta_gemini.json
-Tudo que entra fica com "verificado": false, e a página mostra o selo "Não verificado" até você
+Uso:  python -m src.importar resposta.json
+Tudo que entra fica com "verificado": false, e a página mostra o selo "a confirmar" até você
 conferir o link oficial e trocar para true no manual.json.
 """
 from __future__ import annotations
