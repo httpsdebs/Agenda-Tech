@@ -8,6 +8,10 @@ Agenda de eventos de tecnologia em São Paulo e online no Brasil.
 - Exibe prazos de inscrição, horários e informações sobre ingressos.
 - Gera um arquivo de calendário no navegador.
 
+## Interação
+
+Escolha uma modalidade, tipo ou tema. A lista anterior se recolhe em direção aos filtros e as novas fichas aparecem em sequência. A busca por texto continua imediata.
+
 ## Tecnologias
 
 Python, JavaScript, HTML, CSS e GitHub Actions.
@@ -20,7 +24,7 @@ Execute `python3 -m http.server 8000 --directory docs` na raiz e abra http://loc
 1. `fontes/manual.json`: eventos cadastrados à mão, sempre com o link da página oficial do organizador.
 2. `fontes/feeds.json`: comunidades que publicam calendário `.ics`; o coletor lê esses feeds toda segunda.
 3. `python -m src.coletar` valida tudo (`src/modelo.py`), tira repetidos e eventos passados e escreve `docs/data/eventos.json`.
-4. `docs/index.html` é a página (GitHub Pages, pasta `/docs`). O botão de calendário gera o `.ics` no próprio navegador.
+4. `docs/index.html` é a página (GitHub Pages, entrada na raiz e conteúdo em `/docs`). O botão de calendário gera o `.ics` no próprio navegador.
 
 ### Acontecendo agora, horário e ingresso
 - A página usa o horário de Brasília. Evento de um dia com `hora_inicio` e `hora_fim` mostra "Hoje às 19:00", depois "Acontecendo agora · termina às 18:00" (com a bolinha pulsando) e "Terminou hoje". Sem horário, mostra "Acontecendo agora · hoje". Eventos com mais de 7 dias aparecem como "Em andamento · até dd/mm", sem a bolinha. A tela se atualiza sozinha a cada minuto.
@@ -39,7 +43,7 @@ Copie o formato de `fontes/manual.exemplo.json` para `fontes/manual.json`. Campo
 
 ### Publicar
 1. Crie o repositório e envie estes arquivos.
-2. Settings > Pages > branch `main`, pasta `/docs`.
+2. Settings > Pages > branch `main`, entrada na raiz e conteúdo em `/docs`.
 3. Preencha `fontes/manual.json` (enquanto estiver vazio, a página mostra os eventos de exemplo, com aviso).
 4. Actions > "Atualizar agenda" > Run workflow.
 
